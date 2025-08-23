@@ -1,5 +1,6 @@
-const mongoose = require("mongoose");
-require("dotenv").config();
+import mongoose from "mongoose"
+// import dotenv from "./.env";  
+
 
 const connectWithDb = ()=>{
     mongoose.connect(process.env.DATABASE_URL)
@@ -7,4 +8,4 @@ const connectWithDb = ()=>{
     .catch((error)=>{console.log("error while connecting db",error)})
 }
 
-module.exports = connectWithDb
+export default connectWithDb
