@@ -3,7 +3,7 @@ import generateNanoId from "../utils/helper.js"
 
 
 
-exports.createShortUrlService = (url)=>{
+export default createShortUrlService = (url)=>{
     const shortUrl = generateNanoId(7);
 
         const newUrl = new shortUrl({

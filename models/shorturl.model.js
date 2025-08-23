@@ -1,4 +1,4 @@
-const mongoose = require("mongoose");
+import mongoose from "mongoose"
 
 const shorturlSchema = mongoose.Schema({
     full_url:{
@@ -24,4 +24,6 @@ const shorturlSchema = mongoose.Schema({
 });
 
 
-module.exports = mongoose.model("shortUrl",shorturlSchema)
+const shortUrl = mongoose.model("shortUrl",shorturlSchema)
+
+export default shortUrl
