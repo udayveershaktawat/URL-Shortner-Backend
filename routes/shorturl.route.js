@@ -1,7 +1,7 @@
 import express from "express"
 const router = express.Router();
 
-const { createShortUrl } = require("../controllers/shorturl.controller");
+import { createShortUrl } from "../controllers/shorturl.controller.js"
 
 router.post("/", createShortUrl);
 

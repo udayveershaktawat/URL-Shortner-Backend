@@ -1,6 +1,6 @@
 import { nanoid } from 'nanoid'
 
 
-exports.generateNanoId = (length)=>{
+export const generateNanoId = (length)=>{
     return nanoid(length)
 }

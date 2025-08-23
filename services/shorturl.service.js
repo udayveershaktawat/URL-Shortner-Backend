@@ -1,4 +1,4 @@
-const generateNanoId = require("../utils/helper")
+import generateNanoId from "../utils/helper.js"
 
 
 

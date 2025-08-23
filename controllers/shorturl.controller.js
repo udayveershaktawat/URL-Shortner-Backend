@@ -1,9 +1,8 @@
 
-// const shortUrl = require("../models/shorturl.model");
-const createShortUrlService = require("../services/shorturl.service")
+import createShortUrlService from "../services/shorturl.service.js"
 
 
-exports.createShortUrl = async(req,res)=>{
+export const createShortUrl = async(req,res)=>{
     try{
         const {url} = req.body;
         console.log(req.body)
