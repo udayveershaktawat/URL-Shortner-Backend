@@ -3,6 +3,8 @@ const router = express.Router();
 
 import { createShortUrl } from "../controllers/shorturl.controller.js"
 
-router.post("/", createShortUrl);
+router.post("/c", createShortUrl);
+
+
 
 export default router;

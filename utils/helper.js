@@ -2,6 +2,7 @@ import { nanoid } from 'nanoid';
 
 
 
-export default generateNanoId = (length)=>{
-    return nanoid(length)
+export const generateNanoId = (length)=>{
+    return nanoid(length);
 }
+

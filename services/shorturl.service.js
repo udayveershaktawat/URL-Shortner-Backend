@@ -1,17 +1,13 @@
-import generateNanoId from "../utils/helper.js"
+import { generateNanoId } from "../utils/helper.js";
 
+export const createShortUrlService = (url) => {
+  const shortUrl = generateNanoId(7);
 
+  const newUrl = new urlSchema({
+    full_url: url,
+    short_url: shortUrl,
+  });
 
-
-export default createShortUrlService = (url)=>{
-    const shortUrl = generateNanoId(7);
-
-        const newUrl = new shortUrl({
-            full_url:url,
-            short_url:shortUrl
-
-        })
-
-        newUrl.save();
-        return shortUrl
-}
+  newUrl.save();
+  return shortUrl;
+};
