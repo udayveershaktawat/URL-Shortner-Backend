@@ -6,6 +6,8 @@ export const createShortUrl = async (req, res) => {
 
 
   
+
+  
   console.log(req.body);
   const shortUrl = await createShortUrlService(url);
   res.send(process.env.APP_URL + shortUrl);
