@@ -1,10 +1,8 @@
-import express from "express"
+import express from "express";
 const router = express.Router();
 
-import { createShortUrl } from "../controllers/shorturl.controller.js"
+import { createShortUrl } from "../controllers/shorturl.controller.js";
 
 router.post("/c", createShortUrl);
-
-
 
 export default router;
