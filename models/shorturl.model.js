@@ -26,4 +26,4 @@ const shorturlSchema = mongoose.Schema({
 
 const shortUrl = mongoose.model("shortUrl",shorturlSchema)
 
-export default shortUrl
+export default shortUrl;
